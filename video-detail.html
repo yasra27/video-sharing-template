@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video - VidShare</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">▶</span>
+                Vid<span>Share</span>
+            </a>
+            <div class="search-container">
+                <form class="search-box" id="searchForm">
+                    <input 
+                        type="text" 
+                        class="search-input" 
+                        id="searchInput" 
+                        placeholder="Search videos..."
+                        autocomplete="off"
+                    >
+                    <button type="submit" class="search-btn">🔍</button>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="video-detail-container">
+        <!-- Back Button -->
+        <a href="index.html" class="back-btn">
+            <span>←</span>
+            <span>Back to Videos</span>
+        </a>
+
+        <!-- Video Player -->
+        <div class="video-player-container" id="videoPlayer">
+            <iframe 
+                id="videoIframe"
+                src=""
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen
+            ></iframe>
+        </div>
+
+        <!-- Video Info -->
+        <div class="video-detail-info">
+            <h1 class="video-detail-title" id="videoTitle">Loading...</h1>
+            <div class="video-detail-meta">
+                <span id="videoViews">
+                    <span>👁</span>
+                    <span>-- views</span>
+                </span>
+                <span id="videoDuration">
+                    <span>⏱</span>
+                    <span>--:--</span>
+                </span>
+                <span id="videoDate">
+                    <span>📅</span>
+                    <span>--</span>
+                </span>
+                <span id="videoCategory">
+                    <span>📁</span>
+                    <span>--</span>
+                </span>
+            </div>
+            <p class="video-description" id="videoDescription">
+                Loading video description...
+            </p>
+        </div>
+
+        <!-- Download Section -->
+        <div class="download-section">
+            <h3>📥 Download Video</h3>
+            <a href="#" class="download-btn" id="downloadBtn" target="_blank">
+                <span>⬇</span>
+                <span>Download Now</span>
+            </a>
+            <div class="download-options">
+                <a href="#" class="download-option" data-quality="1080p">HD 1080p</a>
+                <a href="#" class="download-option" data-quality="720p">HD 720p</a>
+                <a href="#" class="download-option" data-quality="480p">SD 480p</a>
+                <a href="#" class="download-option" data-quality="360p">SD 360p</a>
+                <a href="#" class="download-option" data-quality="mp3">MP3 Audio</a>
+            </div>
+        </div>
+
+        <!-- Related Videos -->
+        <div class="related-videos" style="margin-top: 30px;">
+            <h3 style="margin-bottom: 20px; font-size: 1.3rem;">Related Videos</h3>
+            <div class="video-grid" id="relatedVideos">
+                <!-- Related videos will be inserted here -->
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 VidShare. All rights reserved. | For demonstration purposes only.</p>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+    <script>
+        // Initialize video detail page
+        document.addEventListener('DOMContentLoaded', function() {
+            loadVideoDetail();
+        });
+    </script>
+</body>
+</html>

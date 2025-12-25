@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VidShare - Watch & Download Videos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">▶</span>
+                Vid<span>Share</span>
+            </a>
+            <div class="search-container">
+                <form class="search-box" id="searchForm">
+                    <input 
+                        type="text" 
+                        class="search-input" 
+                        id="searchInput" 
+                        placeholder="Search videos..."
+                        autocomplete="off"
+                    >
+                    <button type="submit" class="search-btn">🔍</button>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <!-- Categories -->
+    <nav class="categories" id="categories">
+        <button class="category-btn active" data-category="all">All</button>
+        <button class="category-btn" data-category="trending">🔥 Trending</button>
+        <button class="category-btn" data-category="dance">💃 Dance</button>
+        <button class="category-btn" data-category="prank">😂 Prank</button>
+        <button class="category-btn" data-category="animal">🐾 Animal Memes</button>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-container">
+        <div class="video-grid" id="videoGrid">
+            <!-- Videos will be dynamically inserted here -->
+        </div>
+
+        <!-- No Results Message -->
+        <div class="no-results" id="noResults" style="display: none;">
+            <h2>No videos found</h2>
+            <p>Try a different search term or category</p>
+        </div>
+
+        <!-- Load More -->
+        <div class="load-more-container" id="loadMoreContainer">
+            <button class="load-more-btn" id="loadMoreBtn">Load More</button>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 VidShare. All rights reserved. | For demonstration purposes only.</p>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
